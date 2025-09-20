@@ -1,0 +1,149 @@
+.text-alien{
+ color:#FF993A ;   
+ size: 24px;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 1720px;
+    margin: 0 auto;
+}
+
+.nav-link {
+    font-size: 24px;
+    color: #707070;
+    margin-right: 80px;
+    font-weight: 700;
+    color: #3A2E2E;
+}
+
+.header .flex {
+    display: flex;
+    align-items: center;
+    gap: 120px;
+    padding-top: 41px;
+   padding-bottom: 41px;
+}
+
+.hero .flex  {
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+}
+
+.hero-title {
+    font-size: 48px;
+    color: #FF463A;
+}
+
+.hero-text {
+    font-size: 24px;
+    width: 458;
+height: 56;
+top: 2836px;
+left: 1278px;
+opacity: 1;
+
+}
+
+.hero-btn{
+    background-color: #FF463A;
+    color: #fff;
+    font-size: 32px;
+    padding: 18px 70px;
+   
+    border: none;
+}
+.hero{
+   background-color: #FFE4CC;
+}
+.header{
+    background-color: #ffffff;
+}
+.shop-title{
+color: #FF463A;
+font-size: 36px;
+}
+.shop-text{
+    font-size: 20px;
+}
+.shop-list{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap:wrap ;
+}
+.shop-item-title{
+    font-size: 24px;
+    color: #FF463A;
+  
+}
+.shop-item-price{
+    font-size: 20px;
+  
+}
+.shop-item{
+width:30% ;
+margin-bottom:57px ;
+width: 527;
+height: 348;
+top: 2597px;
+left: 1243px;
+opacity: 1;
+border-radius: 10px;
+
+}
+.tet{
+background-color:#535353;
+    padding: 20px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.rawr{
+   color: #ffffff; 
+}
+.black{
+color:#3A2E2E; ;
+
+}
+.gallery-list{
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+}
+.pancake-item{
+background-color: #EFEFEF;
+width: 49% ;
+
+}
+.film{
+    display: flex;
+    border-radius: 20px;
+}
+.tet{
+background-color:#535353;
+    padding: 20px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.bmw{
+color: #FF993A;
+
+}
